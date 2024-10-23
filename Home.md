@@ -11,4 +11,4 @@ You're someone who regularly tracks your fitness progress, but instead of relyin
 APIs, resources or datasets that may help: 
 https://www.kaggle.com/datasets/fmendes/fmendesdat263xdemos
 
-The datasets have been obtained from kaggle.com/datasets/fmendes/fmendesdat263xdemos/data 
+The datasets have been obtained from https://wwwkaggle.com/datasets/fmendes/fmendesdat263xdemos/data 

@@ -1,4 +1,5 @@
 Calories Burned Prediction Project
+
 Welcome to the Calories Burned Prediction project repository! This project aims to develop a robust machine learning model to accurately predict the number of calories burned during various physical activities based on sensor data. Below is a comprehensive overview of the project, including its objectives, methodology, models used, results, and future enhancements.
 
 Table of Contents
